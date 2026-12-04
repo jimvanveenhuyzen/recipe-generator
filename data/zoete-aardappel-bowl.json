@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Zoete aardappel bowl met avocado, gehakt en hot honey",
+    "description": "Een kleurrijke bowl met geroosterde zoete aardappel, gekruid gehakt, romige avocado, cottage cheese en een zoet-pittige hot honey-saus.",
+    "servings": 2,
+    "prep_time_minutes": 15,
+    "cook_time_minutes": 30,
+    "ingredients": [
+      {
+        "quantity": 500,
+        "unit": "g",
+        "item": "zoete aardappel"
+      },
+      {
+        "quantity": 300,
+        "unit": "g",
+        "item": "gehakt (of vegetarisch gehakt)"
+      },
+      {
+        "quantity": 1,
+        "unit": "stuk",
+        "item": "avocado"
+      },
+      {
+        "quantity": 200,
+        "unit": "g",
+        "item": "cottage cheese"
+      },
+      {
+        "quantity": 1,
+        "unit": "zakje",
+        "item": "gehaktkruiden (of paprikapoeder, komijn, zout, peper en knoflookpoeder)"
+      },
+      {
+        "quantity": 1,
+        "unit": "scheut",
+        "item": "olijfolie"
+      },
+      {
+        "quantity": 1,
+        "unit": "naar smaak",
+        "item": "peper, zout en paprikapoeder"
+      },
+      {
+        "quantity": 60,
+        "unit": "ml",
+        "item": "water"
+      },
+      {
+        "quantity": 2,
+        "unit": "el",
+        "item": "honing"
+      },
+      {
+        "quantity": 1,
+        "unit": "naar smaak",
+        "item": "chilivlokken"
+      }
+    ],
+    "instructions": [
+      "Verwarm de oven voor op 200 °C. Snijd de zoete aardappel in blokjes (of gebruik voorgesneden blokjes). Meng met olijfolie, peper, zout en paprikapoeder.",
+      "Verdeel de zoete aardappel over een bakplaat en rooster 25–30 minuten, totdat de blokjes zacht en gaar zijn.",
+      "Bak ondertussen het gehakt rul. Breng op smaak met een zakje gehaktkruiden, of gebruik paprikapoeder, komijn, zout, peper en knoflookpoeder. Gebruik je vegetarisch gehakt, volg dan eventueel de aanwijzingen op de verpakking.",
+      "Prak of pureer het vruchtvlees van de avocado tot een smeuïge, guacamole-achtige saus.",
+      "Maak de hot honey-saus: meng 60 ml water met 2 eetlepels honing en chilivlokken naar smaak.",
+      "Verdeel de geroosterde zoete aardappel, het gehakt, de avocado en de cottage cheese over twee bowls. Leg de ingrediënten eventueel elk in een eigen kwadrant.",
+      "Drizzle de hot honey-saus over de bowls en serveer direct."
+    ]
+  }
+]
